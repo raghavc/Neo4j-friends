@@ -1,0 +1,17 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: neo4j-friends
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/friends123
+    volumes:
+      - neo4j_data:/data
+      - ./people.csv:/var/lib/neo4j/import/people.csv:ro
+      - ./friendships.csv:/var/lib/neo4j/import/friendships.csv:ro
+      - ./import.cypher:/var/lib/neo4j/import/import.cypher:ro
+
+volumes:
+  neo4j_data:
