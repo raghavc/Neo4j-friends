@@ -1,0 +1,41 @@
+person_id,name,age,city,occupation,interests
+p001,Aarav Patel,22,Hoboken,Data Analyst,soccer;coffee;startups
+p002,Maya Shah,21,Jersey City,UX Designer,painting;coffee;movies
+p003,Jordan Lee,23,New York,Software Engineer,basketball;gaming;ai
+p004,Sofia Garcia,22,Newark,Marketing Associate,travel;music;photography
+p005,Ethan Brooks,24,Brooklyn,Product Manager,running;podcasts;tech
+p006,Priya Nair,23,Edison,Data Scientist,reading;yoga;python
+p007,Noah Kim,21,Queens,CS Student,gaming;k-pop;coding
+p008,Isabella Rossi,25,Hoboken,Finance Analyst,pilates;restaurants;travel
+p009,Marcus Johnson,24,New York,Cybersecurity Analyst,football;gaming;security
+p010,Anika Gupta,22,Jersey City,Business Analyst,dance;coffee;analytics
+p011,Daniel Chen,23,Brooklyn,Backend Engineer,climbing;open-source;ramen
+p012,Emily Nguyen,21,New Brunswick,Nursing Student,baking;hiking;volunteering
+p013,Liam O'Connor,26,Hoboken,Consultant,guitar;running;history
+p014,Zara Khan,22,Newark,Graphic Designer,fashion;art;concerts
+p015,Ben Miller,23,New York,Sales Associate,baseball;standup;coffee
+p016,Rachel Stein,24,Jersey City,Teacher,books;theater;dogs
+p017,Omar Hassan,25,Brooklyn,DevOps Engineer,cloud;cycling;chess
+p018,Chloe Martin,22,Queens,Journalist,writing;film;travel
+p019,Nikhil Rao,23,Edison,ML Engineer,ai;cricket;reading
+p020,Ava Thompson,21,Hoboken,Student,soccer;photography;fashion
+p021,Kevin Park,24,New York,Frontend Developer,angular;music;gaming
+p022,Leila Ahmed,23,Jersey City,HR Coordinator,baking;yoga;events
+p023,Tyler Brown,25,Newark,Operations Analyst,basketball;cars;fitness
+p024,Meera Iyer,22,Brooklyn,Research Assistant,robotics;reading;coffee
+p025,Sam Wilson,26,Queens,Accountant,movies;running;investing
+p026,Grace Liu,23,New York,Data Engineer,databases;hiking;cats
+p027,Arjun Mehta,24,Edison,QA Engineer,cricket;gaming;tech
+p028,Natalie Rivera,22,Hoboken,Event Planner,concerts;dance;food
+p029,Chris Evans,25,Jersey City,Recruiter,football;podcasts;travel
+p030,Fatima Ali,23,Newark,Public Health Analyst,volunteering;reading;yoga
+p031,Victor Santos,24,Brooklyn,Mobile Developer,ios;soccer;coffee
+p032,Hannah Green,22,Queens,Content Creator,film;fashion;photography
+p033,Rohan Desai,25,New York,Risk Analyst,finance;chess;coffee
+p034,Mia Campbell,21,New Brunswick,Biology Student,hiking;music;baking
+p035,Jason Wu,23,Hoboken,Cloud Engineer,aws;basketball;gaming
+p036,Tara Singh,24,Jersey City,Project Coordinator,events;travel;dance
+p037,Brandon Scott,26,Newark,Police Dispatcher,fitness;cars;football
+p038,Irene Petrova,23,Brooklyn,Animator,art;film;dogs
+p039,Dev Sharma,22,Edison,Intern,python;soccer;startups
+p040,Olivia Bennett,25,New York,Attorney,theater;reading;restaurants
